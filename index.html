@@ -194,6 +194,7 @@
       </p>
       <div class="meta">
         <span><strong>Developer:</strong> Drogon Dev Studio</span>
+        <span><strong>Latest Version:</strong> <code id="app-version">1.3.0 (Build 6)</code></span>
         <span><strong>Package ID:</strong> <code>com.drogondevstudio.spendai</code></span>
         <span><strong>Effective Date:</strong> December 6, 2026</span>
         <span><strong>Support:</strong> <a href="mailto:drogondevstudio@gmail.com">drogondevstudio@gmail.com</a></span>
@@ -201,8 +202,8 @@
     </section>
 
     <div class="highlight">
-      <strong>Privacy Summary:</strong> No data ever leaves your mobile device.
-      All expenses, categories, income records, notifications, habit models, and profile details stay stored privately on your phone. Spend.ai does not operate backend servers, does not use analytics or ad trackers, and never sells or shares your information.
+      <strong>Privacy Summary:</strong> No personal or financial data ever leaves your mobile device.
+All expenses, categories, income records, notifications, habit models, and profile details stay stored privately on your phone. Spend.ai does not operate backend servers, does not use analytics or ad trackers, and never sells or shares your information. The app only performs a once-daily anonymous read request to check whether a newer app version is available on Google Play.
     </div>
 
     <section class="section">
@@ -234,7 +235,7 @@
         <li><strong>What Is Read:</strong> Notification title, body text, package name, and timestamp of incoming notifications.</li>
         <li><strong>Strict Filtering:</strong> One-time passwords (OTPs), verification codes, promotional messages, and non-financial personal notifications are immediately discarded and never saved.</li>
         <li><strong>Draft Queue Only:</strong> Valid bank or UPI transaction alerts are queued privately on your device inside the Actions tab for your approval or rejection.</li>
-        <li><strong>No External Transmission:</strong> Raw notification text is never uploaded, logged to external servers, or shared with third parties. Spend.ai does not declare or use Android's <code>INTERNET</code> permission.</li>
+        <li><strong>No External Transmission:</strong> Raw notification text is never uploaded, logged to external servers, or shared with third parties. Android's <code>INTERNET</code> permission is declared solely to fetch a static <code>version.json</code> file once per day for update notifications, sending zero personal or financial data.</li>
         <li><strong>Optional &amp; Revocable:</strong> You can decline Notification Access during setup or revoke it at any time in Android <strong>Settings &rarr; Notifications / Special App Access &rarr; Notification Access</strong>.</li>
       </ul>
     </section>
@@ -286,5 +287,16 @@
       Developed by Drogon Dev Studio &bull; Spend.ai (<code>com.drogondevstudio.spendai</code>)
     </footer>
   </main>
+  <script>
+	  fetch('./version.json', { cache: 'no-cache' })
+	    .then(r => r.ok ? r.json() : null)
+	    .then(data => {
+	      if (data && data.versionName && data.versionCode) {
+		document.getElementById('app-version').textContent =
+		  `${data.versionName} (Build ${data.versionCode})`;
+	      }
+	    })
+	    .catch(() => {});
+	</script>
 </body>
 </html>
