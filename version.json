@@ -1,6 +1,6 @@
 {
-  "versionName": "1.3.0",
-  "versionCode": 6,
+  "versionCode": 7,
+  "versionName": "1.4.0",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.drogondevstudio.spendai",
-  "notes": "Redesigned Cr./Dr. and Dues pages, daily automatic single-file JSON backup, simplified JSON-only Backup & Data, top swipe-to-dismiss toasts, faster confirmation dialogs with Dues/Lent delete prompts, and cleaner Settings, Categories, and Reports screens."
+  "notes": "Redesigned Cr./Dr. and Dues pages, daily automatic single-file JSON backup, simplified JSON-only Backup & Data, top swipe-to-dismiss toasts, faster confirmation dialogs with Dues/Lent delete prompts, daily update notifications, and cleaner Settings, Categories, and Reports screens."
 }
