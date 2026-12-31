@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.0",
+  "versionCode": 8,
+  "versionName": "1.4.1",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.drogondevstudio.spendai",
-  "notes": "Redesigned Cr./Dr. and Dues pages, daily automatic single-file JSON backup, simplified JSON-only Backup & Data, top swipe-to-dismiss toasts, faster confirmation dialogs with Dues/Lent delete prompts, daily update notifications, and cleaner Settings, Categories, and Reports screens."
+  "notes": "Fixed false-positive alerts from emails/job digests, added strict default SMS app filtering with smart UPI fallback deduplication (no double entries), and added multi-currency & international bank alert detection."
 }
